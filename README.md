@@ -9,14 +9,18 @@ I am not obligated to pour all my free time into a single project or into your o
   <img src="https://img.shields.io/badge/ISTP-yellow?style=for-the-badge" />
 </a>
 
-## Roles
-
-<img src="https://img.shields.io/badge/Game%20developer-grey?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Web%20developer-grey?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Package%20maintainer-grey?style=for-the-badge" />
-
 ## Current development vibe
 
+<p>
+  <a href="https://www.reddit.com/r/cybersecurity/">
+    <img src="https://img.shields.io/badge/Blue--Team--Cybersecurity-blue?style=for-the-badge" />
+  </a>
+</p>
+<p>
+  <a href="https://www.reddit.com/r/Gentoo/">
+    <img src="https://img.shields.io/badge/Ebuild--packaging-grey?style=for-the-badge" />
+  </a>
+</p>
 <p>
   <a href="https://www.reddit.com/r/linux/">
     <img src="https://img.shields.io/badge/Linux-white?style=for-the-badge&logo=linux" />
