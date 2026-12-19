@@ -31,8 +31,8 @@ I am not obligated to pour all my free time into a single project or into your o
     <img src="https://img.shields.io/badge/dwm-blue?style=for-the-badge&logo=dwm" />
 </p>
 <p>
-  <a href="https://www.reddit.com/r/wezterm/">
-    <img src="https://img.shields.io/badge/WezTerm-grey?style=for-the-badge&logo=wezterm" />
+  <a href="https://github.com/raphamorim/rio">
+    <img src="https://img.shields.io/badge/Rio-gray?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAA4AAAAOCAMAAAAolt3jAAAAe1BMVEUAAAD%2Bhu/%2BhfD/ferteN/vherpfOXLwv/Lw/%2BA6v%2B5t/V31et%2B6/5x7/%2ByWaaNR4SFSH8wLDMUExggHSRqVGyubLM/PEKIiIwnJipGRUoeHSKKa5o3NzrKys2ioaUuLjJzXYZscpARDxVZa4Rmla0yVmMNCxJMm6o6d4Ux3pY%2BAAAADnRSTlMAbKHA%2B/j7v8GvE/twydOcWrgAAAABb3JOVAHPoneaAAAAj0lEQVQI1zXO4RKCIBBG0XWzdEMlV01UCDXN3v8JW3C6vzjzDQwAkOAlhJiAhGml9UNrXaUo21XXHGvaWwLYPdveDL3hse4QcLLOmZfzzH7OIJusnHtnT%2BZL7S2bQS6bSM8rr2vgO4dsMfFd8SikpYkKe%2BA28t8bwV3t/DnbVQFA6vjGDkXh0wWVRFSWJNsPT4QOiZTpy3UAAAAASUVORK5CYII=" />
   </a>
 </p>
 <p>
